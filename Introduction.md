@@ -1,4 +1,3 @@
-#Introduction
 FIX is an acronym for Flight Information eXchange.  It is a set of protocol specifications for exchanging information between aircraft avionics and flight systems.  This specification and the protocols themselves are licensed under a Creative Commons license that allows anyone to modify and redistribute these documents without charge.
 
 This is a community supported endeavor, with the primary goal of providing a standard method for avionics and flight control systems to communicate with one other in a vendor neutral way.
